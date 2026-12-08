@@ -1,7 +1,7 @@
 # Keyword & Shorts Remover
 
 
-FeedlyとYouTubeの特定チャンネル、特定キーワード、ショート動画非表示
+FeedlyとYouTube 特定キーワード、Short動画、特定チャンネル、、非表示
 
 自分用
 
