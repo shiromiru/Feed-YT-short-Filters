@@ -1,3 +1,3 @@
 # uBlock-Origin-Feedly-YouTube
 
-FeedlyとYouTubeの特定キーワード非表示
+FeedlyとYouTubeの特定キーワード、ショート動画非表示
