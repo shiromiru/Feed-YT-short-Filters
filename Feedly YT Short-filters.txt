@@ -1,5 +1,9 @@
 ! Title:Feedly & YT Shorts Filter (PC)
 
+! FeedlyとYouTube 特定キーワード、Short動画、特定チャンネル、、非表示
+
+自分用
+
 ! 📌記事内キーワード非表示（Feedlyなどで使う）
 feedly.com##article:has-text(/Amazon.com/)
 feedly.com##article:has-text(/フジテレビ/)
