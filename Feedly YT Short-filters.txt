@@ -160,3 +160,12 @@ youtube.com##ytd-playlist-video-renderer:has-text(なべぞー)
 youtube.com##ytd-reel-item-renderer:has-text(なべぞー)
 youtube.com##ytd-rich-grid-media:has-text(なべぞー)
 youtube.com##ytd-rich-shelf-renderer:has-text(なべぞー)
+
+
+! YouTube - チャンネル登録欄のキーワード除外
+
+www.youtube.com##ytd-guide-entry-renderer:has-text(なべぞー)
+www.youtube.com##ytd-mini-guide-entry-renderer:has-text(なべぞー)
+
+www.youtube.com##ytd-guide-entry-renderer:has-text(タケト)
+www.youtube.com##ytd-mini-guide-entry-renderer:has-text(タケト)
